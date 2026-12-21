@@ -1,265 +1,56 @@
----
-import BaseLayout from '../layouts/BaseLayout.astro';
-
-const base = import.meta.env.BASE_URL;
----
-
-<BaseLayout
-  title="Resume | Mike Kelley"
-  description="Mike Kelley's experience in technical writing, documentation engineering, docs-as-code, and documentation team leadership."
->
-  <section class="page-hero wrap resume-hero">
-    <p class="eyebrow">COMPLETE CAREER HISTORY · DOCUMENTATION · LEADERSHIP</p>
-    <h1>Mike Kelley</h1>
-    <p class="resume-role">Technical documentation <span>·</span> Documentation engineering <span>·</span> AI-assisted workflows <span>·</span> Team leadership</p>
-    <p class="lede">Technical writer and documentation leader with 15+ years of experience, from highly technical systems and developer documentation to clear instructions for nontechnical audiences. I work across content, code, AI-assisted workflows, tooling, and team processes to make documentation accurate, useful, and maintainable.</p>
-    <div class="resume-highlights" aria-label="Career highlights"><div><strong>15+ years</strong><span>Technical documentation</span></div><div><strong>8 people</strong><span>Current team leadership</span></div><div><strong>19 people</strong><span>Prior QA supervision</span></div></div>
-    <div class="actions">
-      <a class="button primary" href={`${base}MikeKelley-resume.pdf`} download>Download resume (PDF)</a>
-      <a class="button secondary" href={`${base}writing/`}>Writing samples</a>
-    </div>
-  </section>
-
-  <section class="section wrap resume-content" id="section-career-history" data-toc-section>
-    <div class="resume-section">
-      <div>
-        <p class="eyebrow">CAREER HISTORY</p>
-        <h2>Experience</h2>
-        <p>My full professional history is below, including earlier technical writing, QA, and team supervision roles. For a shorter overview, use the downloadable resume.</p>
-        <div class="timeline resume-timeline">
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Jun 2026 – Present</div>
-            <div>
-              <h3>Documentation Supervisor</h3>
-              <p class="timeline-company">Petersen, Inc.</p>
-              <ul class="plain-list">
-                <li>Lead a team of eight documentation specialists and final inspectors supporting complex defense, nuclear, and commercial manufacturing programs.</li>
-                <li>Manage documentation priorities, delivery schedules, process improvements, and cross-functional resolution of quality and compliance issues across concurrent programs.</li>
-                <li>Coach team members through performance goals and individualized Personal Development Plans, supporting technical growth, accountability, and continuous improvement.</li>
-                <li>Developing a multi-agent AI documentation-review system (in progress), with a roadmap to evaluate documentation packages against SOPs, SWIs, industry specifications, and customer requirements from three perspectives: Petersen, end user, and customer.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Dec 2023 – Dec 2025</div>
-            <div>
-              <h3>Senior Technical Writer II</h3>
-              <p class="timeline-company">Magnit Global, on contract for Google</p>
-              <ul class="plain-list">
-                <li>Converted MadCap Flare XML source from PDF-only publishing to both HTML and PDF output.</li>
-                <li>Worked with aviation regulatory experts covering FAA, CAA, and CASA requirements to draft new regulatory content.</li>
-                <li>Developed CSS styles for documentation output.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Oct 2022 – Apr 2023</div>
-            <div>
-              <h3>Senior Documentation Engineer</h3>
-              <p class="timeline-company">Watershed Informatics</p>
-              <ul class="plain-list">
-                <li>Wrote documentation suites for API-based DNA sequence alignment software.</li>
-                <li>Added and revised Python error messages, added missing type hints, and maintained Python docstrings used to generate the documentation site.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Oct 2018 – Oct 2022</div>
-            <div>
-              <h3>Senior Technical Writer</h3>
-              <p class="timeline-company">Shape Security (part of F5)</p>
-              <ul class="plain-list">
-                <li>Implemented a Git workflow for source and built content and developed publishing processes.</li>
-                <li>Customized portal CSS to distinguish internal-only content using MadCap Flare conditions.</li>
-                <li>Led documentation tools and processes and served as lead developer of the help interface.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Nov 2017 – Oct 2018</div>
-            <div>
-              <h3>Senior Technical Writer II</h3>
-              <p class="timeline-company">SaltStack</p>
-              <ul class="plain-list">
-                <li>Migrated documentation from Sphinx/LaTeX to Markdown, Jekyll, and PrinceXML; merged developer and community PRs to trigger CI/CD documentation builds.</li>
-                <li>Led the documentation team and hired writers to expand the team. <a href={`${base}docs-as-code/`}>Read the docs-as-code case study</a>.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Apr 2014 – Nov 2017</div>
-            <div>
-              <h3>Principal Information Developer</h3>
-              <p class="timeline-company">inContact</p>
-              <ul class="plain-list">
-                <li>Built custom MadCap Flare skins using jQuery, HTML5, and CSS3 and developed documentation styles and standards.</li>
-                <li>Created hover maps, an improved form of image map, and led tools, processes, and development of the online help interface at help.incontact.com.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Oct 2008 – Apr 2014</div>
-            <div>
-              <h3>Senior Technical Writer</h3>
-              <p class="timeline-company">Adaptive Computing</p>
-              <ul class="plain-list">
-                <li>Developed MadCap Flare projects to single-source help content for online and print.</li>
-                <li>Implemented jQuery UI plugins to improve usability and created a landing page that reduced the time customers needed to find relevant content.</li>
-                <li>Led documentation tools and processes and helped develop the help interface.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Jun 2007 – Aug 2008</div>
-            <div>
-              <h3>Technical Writer II</h3>
-              <p class="timeline-company">Adecco Technical</p>
-              <ul class="plain-list">
-                <li>Gathered information from subject-matter experts to create training content.</li>
-                <li>Edited content for localization and wrote certification exams for field agents repairing HP products.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item resume-job">
-            <div class="timeline-date">Jun 2002 – Jun 2007</div>
-            <div>
-              <h3>Technician II / Supervisor I</h3>
-              <p class="timeline-company">Adecco Technical, supporting HP</p>
-              <ul class="plain-list">
-                <li>Hired, trained, and supported up to 19 QA technicians.</li>
-                <li>Documented discovered defects in HP's technical knowledge base and wrote procedures for difficult tests other technicians could not otherwise run.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <aside class="resume-sidebar">
-        <div class="resume-card">
-          <p class="eyebrow">EXPERTISE</p>
-          <h3>Tools and practice</h3>
-          <dl class="expertise-list">
-            <dt>Technical Documentation</dt>
-            <dd>API and developer documentation · Information architecture · Regulatory documentation · Single-source publishing</dd>
-            <dt>Documentation Engineering</dt>
-            <dd>Docs-as-code · Git · CI/CD · MadCap Flare (Certified Advanced Developer) · Jekyll · PrinceXML</dd>
-            <dt>AI-Assisted Workflows</dt>
-            <dd>Prompt engineering · AI-assisted writing and development · Content review and quality assurance</dd>
-            <dt>Technical Skills</dt>
-            <dd>XML · HTML/CSS · JavaScript · Python · Jira · Confluence</dd>
-            <dt>Leadership &amp; Operations</dt>
-            <dd>Team leadership · Documentation strategy · Process improvement · Cross-functional collaboration</dd>
-          </dl>
-        </div>
-
-        <div class="resume-card">
-          <p class="eyebrow">PUBLISHED ARTICLES & PRESENTATIONS</p>
-          <h3>Sharing what I know</h3>
-          <ul class="plain-list">
-            <li>Two-time invited presenter at MadWorld. <a href="https://docs.madcapsoftware.com/madworld/2016/MadWorld2016_Schedule.pdf" target="_blank" rel="noopener noreferrer">2016 conference program (PDF)</a></li>
-            <li>Four invited MadCap webinars on Flare output customization, CSS, and font iconography. Selected recordings and materials: <a href="https://www.madcapsoftware.com/webinars/creating-a-unique-help-experience-using-madcap-flare" target="_blank" rel="noopener noreferrer">Customizing Flare output</a>, <a href="https://www.madcapsoftware.com/webinars/leveraging-css-html5-to-enhance-madcap-flare-output-part-2" target="_blank" rel="noopener noreferrer">CSS and HTML5, Part 2</a>, and <a href="https://www.madcapsoftware.com/webinars/font-iconography-to-enhance-madcap-flare-outputs" target="_blank" rel="noopener noreferrer">Font iconography</a>.</li>
-            <li>Authored “MadWorld conference, 2–5 April 2017,” published in <em>ISTC Communicator</em>, Summer 2017. <a href="https://s3.amazonaws.com/m.k.c/ISTC_Comm1706_MadWorld.pdf" target="_blank" rel="noopener noreferrer">Read my article (PDF)</a></li>
-            <li>Authored an article published by <a href="https://www.ksl.com/article/18505271" target="_blank" rel="noopener noreferrer">KSL.com (read my article)</a></li>
-          </ul>
-        </div>
-
-        <div class="resume-card">
-          <p class="eyebrow">EDUCATION</p>
-          <h3>Boise State University</h3>
-          <p>2026 · Cyber Operations and Resilience</p>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section band" id="section-more-from-my-portfolio" data-toc-section>
-    <div class="wrap contact-strip">
-      <div>
-        <p class="eyebrow">MORE FROM MY PORTFOLIO</p>
-        <h2>See the work behind the experience</h2>
-        <p>Browse writing samples, documentation workflow examples, and working code demos.</p>
-      </div>
-      <div class="actions">
-        <a class="button primary" href={`${base}writing/`}>Writing samples</a>
-        <a class="button secondary" href={`${base}docs-as-code/`}>Docs-as-code</a>
-        <a class="button secondary" href={`${base}demos/`}>Code demos</a>
-      </div>
-    </div>
-  </section>
-
-<style>
-  .resume-hero { position: relative; margin-top: 28px; padding: clamp(30px, 5vw, 60px); border-radius: 14px; background: linear-gradient(120deg, #142b4a 0%, #1c426e 75%, #255484 100%); color: white; overflow: hidden; }
-  .resume-hero::after { content: ""; position: absolute; width: 310px; height: 310px; border: 45px solid rgba(255,255,255,.045); border-radius: 50%; right: -110px; top: -130px; pointer-events: none; }
-  .resume-hero :global(.eyebrow) { color: #ffbd73; }
-  .resume-hero h1 { color: white; font-size: clamp(2.35rem, 4.3vw, 3.7rem); margin-bottom: 8px; }
-  .resume-role { margin: 0 0 18px; font-weight: 650; color: #e7f0fc; letter-spacing: .01em; }
-  .resume-role span { color: #ffbd73; margin-inline: 5px; }
-  .resume-hero :global(.lede) { color: #e2eaf6; max-width: 790px; font-size: 1.04rem; line-height: 1.75; }
-  .resume-hero :global(.button.secondary) { background: transparent; color: white; border-color: #9bb5d1; }
-  .resume-hero :global(.button.secondary:hover) { background: rgba(255,255,255,.12); border-color: white; }
-  .resume-highlights { display: flex; flex-wrap: wrap; gap: 16px 38px; padding-top: 22px; margin-top: 28px; border-top: 1px solid rgba(255,255,255,.23); }
-  .resume-highlights div { display: grid; gap: 1px; }
-  .resume-highlights strong { color: white; font-size: 1.18rem; letter-spacing: -.02em; }
-  .resume-highlights span { font-size: .8rem; color: #c6d8ed; }
-  .resume-content { padding-top: 60px; }
-  .resume-content :global(.resume-section) { grid-template-columns: minmax(0,1fr) 305px; gap: clamp(26px,4vw,55px); }
-  .resume-content :global(.resume-section h2) { margin-bottom: 12px; }
-  .resume-timeline { position: relative; padding-left: 25px; margin-top: 30px; border-left: 2px solid #d5e2f2; }
-  .resume-job { position: relative; grid-template-columns: 1fr !important; gap: 8px !important; margin-bottom: 16px; padding: 23px 26px !important; border: 1px solid #d9e3ef !important; border-radius: 11px; background: white; box-shadow: 0 5px 20px rgba(20,43,74,.045); transition: border-color .2s ease, box-shadow .2s ease; }
-  .resume-job::before { content: ""; position: absolute; top: 28px; left: -33px; width: 12px; height: 12px; border-radius: 50%; background: #2463a6; border: 3px solid #f4f7fb; box-shadow: 0 0 0 2px #c9d8ea; }
-  .resume-job::before { transition: background-color .2s ease, box-shadow .2s ease; }
-  .resume-job:hover::before { background: #e58b2a; box-shadow: 0 0 0 2px #e9b977; }
-  .resume-job:hover { border-color: #a7bfdc !important; box-shadow: 0 9px 26px rgba(20,43,74,.09); }
-  .resume-job :global(.timeline-date) { color: #1c5794; font-size: .77rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-  .resume-job :global(h3) { font-size: 1.16rem; line-height: 1.3; color: #142b4a; margin: 0 0 2px; }
-  .resume-job :global(.timeline-company) { color: #52657b; font-weight: 700; margin: 0 0 12px; font-size: .93rem; }
-  .resume-job :global(.plain-list) { margin: 0; padding-left: 18px; }
-  .resume-job :global(.plain-list li) { color: #40536a; line-height: 1.6; font-size: .91rem; padding: 3px 0; }
-  .resume-job :global(.plain-list li::marker) { color: #d47b24; }
-  .resume-sidebar { display: flex; flex-direction: column; gap: 18px; }
-  .resume-sidebar :global(.resume-card) { border: 1px solid #d9e3ef; border-radius: 11px; padding: 24px; background: white; box-shadow: 0 5px 20px rgba(20,43,74,.045); }
-  .resume-sidebar :global(.resume-card:first-child) { border-top: 4px solid #2463a6; }
-  .resume-sidebar :global(.resume-card:nth-child(2)) { border-top: 4px solid #e18b36; }
-  .resume-sidebar :global(.resume-card:nth-child(3)) { border-top: 4px solid #9bb5d1; }
-  .resume-sidebar :global(.resume-card h3) { margin: 0 0 12px; font-size: 1.12rem; }
-  .resume-sidebar :global(.plain-list) { margin: 0; padding-left: 18px; }
-  .expertise-list { margin: 0; }
-  .expertise-list dt { color: #142b4a; font-size: .88rem; font-weight: 750; margin-top: 15px; }
-  .expertise-list dt:first-child { margin-top: 0; }
-  .expertise-list dd { color: #40536a; font-size: .88rem; line-height: 1.55; margin: 4px 0 0; }
-  .resume-sidebar :global(li) { font-size: .88rem; line-height: 1.55; padding: 6px 0; color: #40536a; }
-  @media (max-width: 850px) { .resume-content :global(.resume-section) { grid-template-columns: 1fr; } .resume-sidebar { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; } .resume-sidebar :global(.resume-card:first-child) { grid-row: span 2; } }
-  @media (max-width: 580px) { .resume-hero { margin-top: 16px; padding: 30px 22px; } .resume-role { font-size: .9rem; } .resume-highlights { gap: 15px 22px; } .resume-timeline { padding-left: 17px; } .resume-job { padding: 20px 18px !important; } .resume-job::before { left: -25px; } .resume-sidebar { display: flex; } }
-</style>
-
-<style is:global>
-  @media print {
-    .site-header, .site-footer, .skip-link,
-    .page-hero .actions, .contact-strip, .resume-card {
-      display: none !important;
-    }
-    body { background: #fff !important; color: #111 !important; }
-    .wrap { width: 100% !important; max-width: none !important; }
-    .page-hero { padding: 0 0 12px !important; margin: 0 !important; }
-    .page-hero h1 { font-size: 25pt !important; }
-    .page-hero .lede { font-size: 10pt !important; }
-    .section { padding: 0 !important; }
-    .resume-section { display: block !important; }
-    .timeline-item { grid-template-columns: 110px 1fr !important; gap: 14px !important; break-inside: avoid; }
-    .timeline-item h3 { font-size: 11pt !important; }
-    .timeline-item p, .timeline-item li { font-size: 9pt !important; }
-    .timeline-item ul { margin-top: 4px; margin-bottom: 8px; }
-    .eyebrow { font-size: 8pt !important; }
-    a { color: inherit !important; text-decoration: none !important; }
-  }
-</style>
-
-</BaseLayout>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Résumé | Mike Kelley</title><link href="/site.css" rel="stylesheet"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#102c45"/><path d="M7 29V11l8 11 8-11v18" fill="none" stroke="white" stroke-width="3.1" stroke-linejoin="round"/><path d="M33 10l-8 10 8 10" fill="none" stroke="#ff893d" stroke-width="3.3"/></svg>Mike Kelley</a><nav aria-label="Main"><a href="/index.html#writing">Writing</a><a href="/index.html#projects">Engineering</a><a href="/index.html#leadership">Leadership</a><a href="/index.html#speaking">Speaking</a><a href="/about.html">About</a><a class="resume" href="/Mike-Kelley-Resume.pdf">Résumé</a></nav></div></header><main id="main"><article class="paper"><p class="eyebrow">Senior Technical Writer</p><h1>Mike Kelley</h1><p><a href="/Mike-Kelley-Resume.pdf">Download résumé (PDF)</a></p>
+<h2>TECHNICAL WRITING AND DOCUMENTATION ENGINEERING</h2>
+<p>I wrote the help for inContact’s flagship product while redesigning the company’s entire help site. The old site was behind a firewall. The new one went public and became a MadCap Customer Showcase. I’ve since documented cybersecurity software, a bioinformatics platform and autonomous delivery drones.</p>
+<p>MadCap Flare Certified Advanced Developer   •   Two MadWorld presentations   •   Three MadCap webinars</p>
+<p>Tools   |   Flare, Git, Markdown, XML, HTML, CSS, JavaScript, Python, Jira and Confluence</p>
+<h2>SELECTED EXPERIENCE</h2>
+<p>FQA Inspector  |  Albany Engineered Composites  |  Dec 2026 – Present</p>
+<h3>Documentation Supervisor  |  Petersen, Inc.</h3>
+<p>Jun 2026 – Oct 2026</p>
+<ul><li>Led eight documentation specialists and inspectors on defense, nuclear and commercial projects.</li>
+<li>Won management support with a single-agent demo. Built a five-agent prototype in Copilot Studio and Power Automate and tested it on sample final document packages.</li>
+<li>Used OCR to isolate visible PDF text. Configured separate reviews for customer requirements, internal procedures and readability, with low-confidence findings flagged for human review.</li></ul>
+<h3>Senior Technical Writer II  |  Magnit Global (contract assignment at Wing, Alphabet)</h3>
+<p>Dec 2023 – Dec 2025</p>
+<ul><li>Wrote most hardware specifications and maintenance instructions for Wing’s then-largest drone. Worked with Wing’s regulatory team on FAA, CAA and CASA submissions.</li>
+<li>Built and maintained the MadCap Flare HTML target for flight and maintenance crews. Trained four writers to use conditions and variables to reduce duplication across HTML and regulatory PDFs.</li></ul>
+<h3>Senior Documentation Engineer  |  Watershed Informatics</h3>
+<p>Oct 2022 – Apr 2023</p>
+<ul><li>Maintained REST API and Python SDK documentation as the sole writer. Edited Python docstrings, type hints and error messages directly in the source code.</li>
+<li>Wrote tutorials in Prismic for biologists and bioinformaticians. Ran code samples, sent API requests and tested the documented workflows.</li></ul>
+<h3>Senior Technical Writer  |  Shape Security (F5)</h3>
+<p>Oct 2018 – Oct 2022</p>
+<ul><li>Wrote Shape Bot Defense documentation for developers and system administrators.</li>
+<li>Cut deployment time for a 2,000-page site from 4–6 hours to about 45 minutes by scripting a single SCP transfer of the Flare output archive and unpacking it on the server.</li>
+<li>Replaced direct commits to main with Git branches and merges. Created training for five writers.</li>
+<li>Used CSS to add red borders and warnings to passages Flare excluded from customer builds.</li></ul>
+<h2>EARLIER EXPERIENCE</h2>
+<h3>Senior Technical Writer II  |  SaltStack</h3>
+<p>Nov 2017 – Oct 2018</p>
+<ul><li>Replaced the Sphinx and LaTeX publishing system for all enterprise products. Configured Jekyll to use existing source files without conversion, built templates and used PrinceXML for PDFs.</li>
+<li>Automated builds and deployment on merge to main after review and testing. As the sole writer, led hiring for a second writer.</li></ul>
+<h3>Principal Information Developer  |  inContact</h3>
+<p>Apr 2014 – Nov 2017</p>
+<ul><li>Designed and coded a new interface for a help site with nearly 1,000 pages. Replaced the three-pane layout with custom top navigation using MadCap Flare, HTML, CSS and jQuery.</li>
+<li>Wrote all the original MAX help content and released it alongside the redesigned site.</li>
+<li>Created HoverMaps for interactive screenshots. Demonstrated them at MadWorld and published a generator and starter project for other Flare authors.</li></ul>
+<h3>Senior Technical Writer  |  Adaptive Computing</h3>
+<p>Oct 2008 – Apr 2014</p>
+<ul><li>Wrote most Moab and TORQUE documentation for data center and high-performance computing (HPC) administrators. Tested Linux procedures as hardware access allowed.</li>
+<li>Migrated static HTML to MadCap Flare, maintained CSS and extended the help site with jQuery UI.</li>
+<li>Wrote the team’s style and standards guide and trained a new writer.</li></ul>
+<p>Administrator guides   <a href="https://docs.adaptivecomputing.com/mwm/7-2-6/mwmAdminGuide-7.2.6.pdf">Moab Workload Manager 7.2.6</a>   /   <a href="https://docs.adaptivecomputing.com/torque/4-2-7/torqueAdminGuide-4.2.7.pdf">TORQUE Resource Manager 4.2.7</a></p>
+<h3>Technical Writer II  |  Adecco Technical, supporting HP</h3>
+<p>Jun 2007 – Aug 2008</p>
+<ul><li>Wrote certification exams for HP service technicians. Taught regional instructors in English and prepared training materials for distribution in 12 languages.</li>
+<li>Wrote all text and captured the screenshots for two HP printer guides and a technical white paper.</li></ul>
+<h3>Technician II / Supervisor I  |  Adecco Technical, supporting HP</h3>
+<p>Jun 2002 – Jun 2007</p>
+<ul><li>Supervised up to 19 QA technicians. Handled training, scheduling, reviews and discipline.</li>
+<li>Performed exploratory testing, verified defects and scripted setup tasks after Windows reimaging.</li></ul>
+<h2>SPEAKING AND PUBLICATIONS</h2>
+<p>MadCap Software   <a href="https://docs.madcapsoftware.com/madworld/2016/MadWorld2016_Schedule.pdf">MadWorld 2016</a>   /   <a href="https://www.madcapsoftware.com/webinars/creating-a-unique-help-experience-using-madcap-flare">Flare help design</a>   /   <a href="https://www.madcapsoftware.com/webinars/leveraging-css-html5-to-enhance-madcap-flare-output-part-2">CSS and HTML5</a>   /   <a href="https://www.madcapsoftware.com/webinars/font-iconography-to-enhance-madcap-flare-outputs">Font iconography</a></p>
+<p>Published writing   <a href="https://s3.amazonaws.com/m.k.c/ISTC_Comm1706_MadWorld.pdf">MadWorld in ISTC Communicator</a>   /   <a href="https://www.ksl.com/article/18505271">KSL.com</a></p>
+<h2>EDUCATION</h2>
+<p>Boise State University  |  Enrolled in Cyber Operations and Resilience</p>
+<p>Coursework   |   Technical Communication (Boise State) · English and Communications (Utah Valley)</p></article></main><footer><div class="wrap bar"><b>Mike Kelley · North Salt Lake, Utah</b><div class="links"><a href="mailto:mikekelley89@gmail.com"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email Mike</a><a href="https://www.linkedin.com/in/mike-kelley"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor" stroke="none"/><g fill="white" stroke="none"><circle cx="7" cy="7" r="1.45"/><path d="M5.7 10h2.6v8H5.7zM10 10h2.5v1.1C14 9 18.6 9 18.6 13.1V18H16v-4.3c0-2.5-3.4-2.4-3.4 0V18H10Z"/></g></svg>LinkedIn</a><a href="https://github.com/MikeKelley89"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.25.8-.56v-2.25c-3.2.7-3.9-1.4-3.9-1.4-.52-1.33-1.3-1.68-1.3-1.68-1.06-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.76 2.69 1.25 3.4.95.09-.75.39-1.26.73-1.55-2.55-.29-5.24-1.27-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.43-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.31c0 .31.21.66.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub</a><a href="/Mike-Kelley-Resume.pdf"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M9 12h6m-6 4h6"/></svg>Résumé (PDF)</a></div></div></footer></body></html>
