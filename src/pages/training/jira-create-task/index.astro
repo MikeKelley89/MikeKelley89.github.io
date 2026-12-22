@@ -5,7 +5,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
   <p class="eyebrow">Jira Cloud · 5–7 minutes</p>
   <h1>Create and assign a task in Jira Cloud</h1>
   <p>A new hire found several broken links in your onboarding checklist. Create a task for the teammate who maintains the checklist. Include enough detail for them to know when they’re done.</p>
-  <p><a href="/Jira_Cloud_Task_Training_Guide.pdf" download>Download the two-page guide (PDF)</a></p>
+  <p class="screen-only"><a href="/Jira_Cloud_Task_Training_Guide.pdf" download>Download the two-page guide (PDF)</a></p>
   <h2>Before you begin</h2>
   <p>Sign in to Jira Cloud. Choose a space where you have permission to create and assign work items. If you’re practicing, use a test space.</p>
   <h2>Create the task</h2>
@@ -20,6 +20,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
     <p>Check each link in the new-hire onboarding checklist. Replace broken links and update any instructions that no longer match the pages they link to.</p>
     <p>When you’re done, open each link from the revised checklist and make sure it takes you to the right page. Send the checklist to the team for review.</p>
   </div>
+  <h2 class="print-only">Assign the task</h2>
   <ol start="5">
     <li>In <strong>Assignee</strong>, select the teammate who maintains the checklist.</li>
     <li>Fill in any other required fields and select <strong>Create</strong>.</li>
@@ -34,5 +35,38 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
   <p><strong>Can’t see Assignee?</strong> Expand the form or select <strong>Configure fields</strong>. You can also open the task after you create it and assign it there.</p>
   <p><strong>Can’t select your teammate?</strong> Check that they have access to the space and that you have permission to assign work items.</p>
   <p><a href="https://support.atlassian.com/jira-software-cloud/docs/create-a-work-item-and-a-subtask/">Atlassian’s instructions for creating work items and subtasks</a></p>
-  <p><a href="/writing/">More writing samples</a></p>
+  <p class="screen-only"><a href="/writing/">More writing samples</a></p>
+  <style is:global>
+    .print-only { display: none; }
+    @page {
+      size: Letter;
+      margin: .6in .75in .75in;
+      @bottom-left {
+        content: "Mike Kelley    /    Jira Cloud";
+        color: #405c70;
+        font: 9pt system-ui, sans-serif;
+      }
+      @bottom-right {
+        content: counter(page) " / " counter(pages);
+        color: #405c70;
+        font: 9pt system-ui, sans-serif;
+      }
+    }
+    @media print {
+      :root { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      nav, footer, .screen-only, .skip { display: none; }
+      header .wrap { min-height: 0; width: 100%; padding: 0 0 10pt; }
+      .brand { font-size: 14pt; }
+      .brand svg { width: 23pt; }
+      .paper { width: 100%; margin: 14pt 0 0; }
+      .paper h1 { font-size: 27pt; margin: 6pt 0 12pt; }
+      .paper h2 { font-size: 19pt; margin: 15pt 0 7pt; break-after: avoid; }
+      .paper .print-only { display: block; break-before: page; margin-top: 0; }
+      .paper p, .paper li { font-size: 11.5pt; line-height: 1.42; margin: 0 0 8pt; break-inside: avoid; }
+      .paper .eyebrow { font-size: 9pt; }
+      .paper ol { margin: 0; padding-left: 20pt; }
+      .paper .feature-card { padding: 13pt 16pt; margin: 12pt 0 0; break-inside: avoid; }
+      .paper .feature-card p:last-child { margin: 0; }
+    }
+  </style>
 </BaseLayout>
