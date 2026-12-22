@@ -4,7 +4,7 @@ const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout title="My weather app had a key problem | Mike Kelley" description="I wrote a weather app that gave anyone who used it a copy of my OpenWeather API key. Here’s what I changed and how you can check it yourself.">
   <article class="wrap walkthrough">
-    <header class="page-hero" id="section-implementation-and-lessons">
+    <div class="page-hero" id="section-implementation-and-lessons">
       <p class="eyebrow">OpenWeather API walkthrough</p>
       <h1>My weather app had a key problem</h1>
       <p class="lede">In the first version of my weather app, you gave me your ZIP code and I gave you the weather. I also gave you my OpenWeather API key.</p>
@@ -14,8 +14,19 @@ const base = import.meta.env.BASE_URL;
         <a class="button primary" href={`${base}demos/#try-it`}>Try the weather app</a>
         <a class="button secondary" href="https://github.com/MikeKelley89/openWeatherApi">See the original project on GitHub</a>
       </div>
-    </header>
+    </div>
 
+    <details>
+      <summary>In this walkthrough</summary>
+      <ul>
+        <li><a href="#howItWorks">What did your browser ask for?</a></li>
+        <li><a href="#coordinates">Where’s 84010?</a></li>
+        <li><a href="#results">Where did that number come from?</a></li>
+        <li><a href="#lessons">Five digits will get you past the button</a></li>
+        <li><a href="#api-key">What did I actually protect?</a></li>
+        <li><a href="#acknowledgements">Who wrote what?</a></li>
+      </ul>
+    </details>
     <section id="howItWorks" data-toc-section>
       <p class="eyebrow">Try it yourself</p>
       <h2>What did your browser ask for?</h2>
@@ -85,7 +96,7 @@ $("#main_temp").text(
       <p>In hindsight, <code>isValidZip</code> is a pretty generous name for that function. <code>00000</code> passes.</p>
       <p>The Worker checks for five digits again because anyone can send it a request without using my form. If OpenWeather returns a <code>404</code> for the ZIP code, the page displays “No location was found for that ZIP code.”</p>
       <p>The app clears the previous results before it sends the request. If you look up Bountiful and the next lookup times out, I don’t want you reading Bountiful’s weather and thinking it’s yours. The browser waits up to 12 seconds.</p>
-      <h2>What did I actually protect?</h2>
+      <h2 id="api-key">What did I actually protect?</h2>
       <p>My key. You can still copy the request you found in the Network tab and ask my Worker for the weather. Those requests can still count against my OpenWeather allowance.</p>
       <p>The Worker tells browsers which site can read its replies. That’s what CORS does here. It doesn’t identify who’s asking. Even with rate limiting turned on, the Worker’s count is approximate, so I still need to watch usage and set limits at OpenWeather.</p>
       <p>One more limitation matters if there’s a storm. The app displays only the first alert OpenWeather sends back. Don’t rely on this demo for emergency warnings.</p>
@@ -104,13 +115,7 @@ $("#main_temp").text(
     </section>
   </article>
   <style>
-    .walkthrough { max-width: 760px; padding-bottom: 4rem; overflow-wrap: anywhere; }
-    .walkthrough .page-hero { padding-bottom: 1rem; }
-    .walkthrough section { padding: 2rem 0 1rem; scroll-margin-top: 6rem; }
-    .walkthrough h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); line-height: 1.2; margin: 1rem 0; }
-    .walkthrough p, .walkthrough li { line-height: 1.7; }
-    .walkthrough li { margin: .5rem 0; }
-    .walkthrough pre.walkthrough-code { overflow-x: auto; border-radius: 8px; font-size: .9rem; }
+    .walkthrough pre.walkthrough-code { border-radius: 8px; font-size: .9rem; }
     .walkthrough pre code { overflow-wrap: normal; }
   </style>
 </BaseLayout>

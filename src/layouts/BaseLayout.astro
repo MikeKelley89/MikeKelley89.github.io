@@ -1,15 +1,9 @@
 ---
-import '../styles/global.css';
-import OnThisPage from '../components/OnThisPage.astro';
-
 interface Props {
   title: string;
-  description?: string;
+  description: string;
 }
-
-const { title, description = 'Technical writing, documentation engineering, and docs-as-code portfolio.' } = Astro.props;
-const base = import.meta.env.BASE_URL;
-const currentPath = Astro.url.pathname;
+const { title, description } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
@@ -17,8 +11,9 @@ const currentPath = Astro.url.pathname;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#142b4a" />
+    <meta name="theme-color" content="#102c45" />
     <title>{title}</title>
+    <link rel="stylesheet" href="/site.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" />
     <script is:inline defer src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js"></script>
     <script is:inline defer src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
@@ -33,24 +28,29 @@ const currentPath = Astro.url.pathname;
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="wordmark" href={base}>Mike Kelley <span aria-hidden="true">/</span> Technical Documentation</a>
-      <nav aria-label="Main navigation">
-        <a href={base} aria-current={currentPath === base ? 'page' : undefined}>Home</a>
-        <a href={`${base}writing/`} aria-current={currentPath === `${base}writing/` || currentPath === `${base}writing` ? 'page' : undefined}>Writing Samples</a>
-        <a href={`${base}docs-as-code/`} aria-current={currentPath === `${base}docs-as-code/` || currentPath === `${base}docs-as-code` ? 'page' : undefined}>Docs-as-Code</a>
-        <a href={`${base}demos/`} aria-current={currentPath === `${base}demos/` || currentPath === `${base}demos` ? 'page' : undefined}>Code Demos</a>
-        <a href={`${base}resume/`}>Resume</a>
-      </nav>
-    </header>
-    <main id="main" class="page-with-toc">
-      <div id="page-content"><slot /></div>
-      <OnThisPage />
-    </main>
-    <footer class="site-footer wrap">
-      <span>Mike Kelley · Technical Writing & Documentation Engineering</span>
-      <span>Built with Astro</span>
-    </footer>
+    <a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#102c45"/><path d="M7 29V11l8 11 8-11v18" fill="none" stroke="white" stroke-width="3.1" stroke-linejoin="round"/><path d="M33 10l-8 10 8 10" fill="none" stroke="#ff893d" stroke-width="3.3"/></svg>Mike Kelley</a><nav aria-label="Main"><a href="/index.html#writing">Writing</a><a href="/index.html#projects">Engineering</a><a href="/index.html#leadership">Leadership</a><a href="/index.html#speaking">Speaking</a><a href="/about.html">About</a><a class="resume" href="/Mike-Kelley-Resume.pdf">Résumé</a></nav></div></header>
+    <main id="main" class="paper"><div id="page-content"><slot /></div></main>
+    <footer><div class="wrap bar"><b>Mike Kelley · North Salt Lake, Utah</b><div class="links"><a href="mailto:mikekelley89@gmail.com"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email Mike</a><a href="https://www.linkedin.com/in/mike-kelley"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor" stroke="none"/><g fill="white" stroke="none"><circle cx="7" cy="7" r="1.45"/><path d="M5.7 10h2.6v8H5.7zM10 10h2.5v1.1C14 9 18.6 9 18.6 13.1V18H16v-4.3c0-2.5-3.4-2.4-3.4 0V18H10Z"/></g></svg>LinkedIn</a><a href="https://github.com/MikeKelley89"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.25.8-.56v-2.25c-3.2.7-3.9-1.4-3.9-1.4-.52-1.33-1.3-1.68-1.3-1.68-1.06-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.76 2.69 1.25 3.4.95.09-.75.39-1.26.73-1.55-2.55-.29-5.24-1.27-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.43-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.31c0 .31.21.66.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub</a><a href="/Mike-Kelley-Resume.pdf"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M9 12h6m-6 4h6"/></svg>Résumé (PDF)</a></div></div></footer>
   </body>
 </html>
+<style is:global>
+  .paper { overflow-wrap: anywhere; }
+  .paper .wrap { width: 100%; }
+  .paper summary { cursor: pointer; color: var(--link); font-weight: 600; }
+  .paper :not(pre) > code { background: var(--sky); padding: .08em .25em; border-radius: 4px; }
+  .paper pre { max-width: 100%; overflow-x: auto; }
+  .paper .feature-card, .weather-form { background: var(--sky); padding: clamp(16px,4vw,30px); border-radius: 8px; }
+  .paper .feature-card h3, .paper .feature-card p:first-child { margin-top: 0; }
+  .paper .small-note, .paper .form-help { font-size: .95rem; color: var(--dim); margin: .6rem 0; }
+  .paper .error-text, #weatherError { color: #922e0d; }
+  .input-row, .weather-main, .weather-meta { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+  .input-row { margin-top: .5rem; }
+  .input-row input, .input-row button { font: inherit; min-width: 0; max-width: 100%; padding: .6rem .9rem; border: 1px solid var(--ink); border-radius: 5px; }
+  .input-row input { width: 10rem; }
+  .input-row button { background: var(--ink); color: white; cursor: pointer; }
+  .input-row button:disabled { background: var(--dim); cursor: default; }
+  .weather-result { padding: 1rem; background: white; border-left: 4px solid var(--hot); margin-top: 1rem; }
+  .weather-result h3 { margin-top: 0; }
+  .weather-temp { font-size: 2.6rem; }
+  .weather-meta strong { display: block; }
+</style>

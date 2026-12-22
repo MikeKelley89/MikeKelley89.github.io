@@ -1,140 +1,53 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout
-  title="Writing Samples | Mike Kelley"
-  description="Public technical writing samples spanning B2B SaaS help systems, API documentation, enterprise printer documentation, open-source tutorials, and published articles."
->
-  <section class="page-hero wrap">
-    <p class="eyebrow">PORTFOLIO / WRITING SAMPLES</p>
-    <h1>Documentation people can use, built around the work they need to do</h1>
-    <p class="lede">Much of my recent work has been for security and enterprise-software companies whose product documentation is available only behind a firewall. The examples below are public work that gives a representative view of my documentation, interface design, API work, hardware content, and published writing.</p>
+<BaseLayout title="Writing samples | Mike Kelley" description="Read the help I wrote for MAX, try my weather app or read the printer guides I wrote at HP.">
+  <p class="eyebrow">Writing samples</p>
+  <h1>What can I show you?</h1>
+  <p>I spent four years writing about cybersecurity software at Shape Security. Most of that documentation is behind a firewall.</p>
+  <p>The help I wrote for inContact MAX is public. You can read it without signing in.</p>
+
+  <section id="section-selected-work">
+    <h2>The help for inContact MAX</h2>
+    <p>I wrote all the original help for MAX. While I was at it, I redesigned and coded the help site for the rest of the company’s products, too.</p>
+    <p>When we went live in 2015, MadCap Software contacted us about featuring the site in a customer showcase.</p>
+    <p><a href="https://help.incontact.com/Content/Agent/MAX/MAX.htm">Read the MAX help</a> · <a href="/max.html">How I redesigned the site</a></p>
   </section>
 
-  <section class="section wrap" id="section-software-training" data-toc-section>
-    <div class="section-heading">
-      <p class="eyebrow">SOFTWARE TRAINING</p>
-      <h2>Task-based software training guide</h2>
-      <p>A short instructional sample for new software users, with a learning objective, prerequisites, guided practice, and a success check.</p>
-    </div>
-    <article class="writing-preview">
-      <p class="tag">JIRA CLOUD · TRAINING GUIDE</p>
-      <h3>Create and Assign a Task in Jira Cloud</h3>
-      <p>A beginner-friendly lesson on creating a Jira work item, assigning ownership, and verifying the result. Includes a realistic scenario, numbered steps, completion criteria, a practice activity, and troubleshooting tips.</p>
-      <p><a href={`${base}training/jira-create-task/`}>Read the Jira Cloud training guide ↗</a></p>
-    </article>
+  <section id="section-hardware-documentation">
+    <h2>What you saw on the printer</h2>
+    <p>When I joined the writing team at HP, I was the only one who knew how to get a screenshot off the printer. I’d spent the previous five years in the test lab.</p>
+    <p>I took the screenshots and wrote the text for all three of these in Word. Another business unit supplied the drawings.</p>
+    <ul>
+      <li><a href="https://h10032.www1.hp.com/ctg/Manual/c00901198.pdf">Printing guide for the HP CM8060 and CM8050</a> (PDF)</li>
+      <li><a href="https://h10032.www1.hp.com/ctg/Manual/c00872967.pdf">Quick reference guide for the HP CM8060 and CM8050</a> (PDF)</li>
+      <li><a href="https://h10032.www1.hp.com/ctg/Manual/c01299550.pdf">New device configurations for administrators</a> (PDF)</li>
+    </ul>
+    <p><a href="/about.html">How I went from testing printers to writing about them</a></p>
   </section>
 
-  <section class="section wrap" id="section-selected-work" data-toc-section>
-    <div class="section-heading">
-      <p class="eyebrow">SELECTED WORK</p>
-      <h2>Product documentation and help systems</h2>
-      <p>These examples show different parts of the job: creating task-oriented product content, designing the place where people find it, and explaining technical behavior clearly.</p>
-    </div>
-    <div class="feature-grid">
-      <article class="feature-card">
-        <span class="feature-number">01 / B2B SAAS</span>
-        <h3>inContact MAX documentation and help interface</h3>
-        <p>This is the work I’m most proud of. I wrote the entirety of the MAX documentation and led the design and development of its help interface, using Google Material as the design standard. When the first version of the new help system launched in 2015, MadCap Software contacted us about featuring it in a customer showcase. The documentation remains relatively unchanged.</p>
-        <p><a href="https://help.incontact.com/Content/Agent/MAX/MAX.htm" target="_blank" rel="noopener noreferrer">View inContact MAX help ↗</a></p>
-      </article>
-      <article class="feature-card">
-        <span class="feature-number">02 / API + JAVASCRIPT</span>
-        <h3>My weather app had a key problem</h3>
-        <p>I needed an API key to get the weather from OpenWeather. In the first version of my app, I gave you a copy of it, too. Here’s how I fixed that.</p>
-        <p><a href={`${base}demos/openweather/`}>Read the OpenWeather walkthrough ↗</a></p>
-        <p class="small-note"><a href={`${base}demos/`}>Try the weather app</a></p>
-      </article>
-    </div>
+  <section id="section-software-training">
+    <h2>Give someone a job in Jira</h2>
+    <p>Your new hires use a checklist to get started. A few of the links go nowhere. Who’s going to fix them?</p>
+    <p><a href="/training/jira-create-task/">Create a task in Jira Cloud and assign it to a teammate</a></p>
   </section>
 
-  <section class="section band" id="section-hardware-documentation" data-toc-section>
-    <div class="wrap">
-      <div class="section-heading">
-        <p class="eyebrow">HARDWARE DOCUMENTATION</p>
-        <h2>Enterprise printer and copier content at HP</h2>
-        <p>I wrote content for HP enterprise-level printer and copier hardware. These publicly available manuals are examples of documentation for complex physical products, where instructions need to be clear, accurate, and usable.</p>
-      </div>
-      <div class="project-grid">
-        <article class="sample">
-          <span class="tag">HP · Manual</span>
-          <h3>HP manual c00901198</h3>
-          <p>Publicly available HP manual.</p>
-          <a href="https://h10032.www1.hp.com/ctg/Manual/c00901198.pdf" target="_blank" rel="noopener noreferrer">Read manual (PDF) ↗</a>
-        </article>
-        <article class="sample">
-          <span class="tag">HP · Manual</span>
-          <h3>HP manual c01299550</h3>
-          <p>Publicly available HP manual.</p>
-          <a href="https://h10032.www1.hp.com/ctg/Manual/c01299550.pdf" target="_blank" rel="noopener noreferrer">Read manual (PDF) ↗</a>
-        </article>
-        <article class="sample">
-          <span class="tag">HP · Manual</span>
-          <h3>HP manual c00872967</h3>
-          <p>Publicly available HP manual.</p>
-          <a href="https://h10032.www1.hp.com/ctg/Manual/c00872967.pdf" target="_blank" rel="noopener noreferrer">Read manual (PDF) ↗</a>
-        </article>
-      </div>
-    </div>
+  <section id="section-developer-and-open-source-content">
+    <h2>Installing Salt</h2>
+    <p>At SaltStack, I spent most of my time on the enterprise products. The <a href="https://docs.saltproject.io/salt/user-guide/en/latest/topics/installation.html">Salt installation tutorial</a> is one of the open-source guides I worked on. The community has been updating it since I left.</p>
+    <p><a href="/salt.html">What I changed about the way we published the enterprise guides</a></p>
+    <h2>My weather app had a key problem</h2>
+    <p>I needed an API key to get the weather from OpenWeather. In the first version of my app, I gave you a copy of it, too.</p>
+    <p><a href="/demos/openweather/">How I fixed that</a> · <a href="/demos/">Try the weather app</a></p>
   </section>
 
-  <section class="section wrap" id="section-developer-and-open-source-content" data-toc-section>
-    <div class="section-heading">
-      <p class="eyebrow">DEVELOPER AND OPEN-SOURCE CONTENT</p>
-      <h2>Installation tutorials at SaltStack</h2>
-      <p>At SaltStack, I worked almost exclusively on the enterprise product. Most of the open-source documentation is community-maintained today, but this installation tutorial is one of the public resources I worked on.</p>
-    </div>
-    <article class="writing-preview">
-      <p class="tag">SALTSTACK · TUTORIAL</p>
-      <h3>Installing Salt</h3>
-      <p>This tutorial is a practical example of developer-facing instructional content: readers arrive with a goal, need to choose the right path for their environment, and need steps they can follow to reach a working installation.</p>
-      <p><a href="https://docs.saltproject.io/salt/user-guide/en/latest/topics/installation.html" target="_blank" rel="noopener noreferrer">Read the Salt installation guide ↗</a></p>
-      <p><a href={`${base}docs-as-code/`}>Explore my SaltStack docs-as-code migration and CI/CD workflow ↗</a></p>
-    </article>
+  <section id="section-published-articles">
+    <h2>Outside the help system</h2>
+    <p>I wrote about <a href="https://s3.amazonaws.com/m.k.c/ISTC_Comm1706_MadWorld.pdf">presenting at MadWorld (PDF)</a> for <em>Communicator</em>, the journal of the Institute of Scientific and Technical Communicators.</p>
+    <p>My <a href="https://www.ksl.com/article/18505271">KSL article about a Utah community choir</a> started as a school assignment.</p>
   </section>
-
-  <section class="section band" id="section-published-articles" data-toc-section>
-    <div class="wrap">
-      <div class="section-heading">
-        <p class="eyebrow">PUBLISHED ARTICLES</p>
-        <h2>Writing for professional and general audiences</h2>
-        <p>Alongside technical documentation, I’ve had two articles published for different audiences and purposes.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <span class="feature-number">01 / INDUSTRY PUBLICATION</span>
-          <h3>ISTC Communicator: MadWorld</h3>
-          <p>An article about the MadWorld user conference, published in the Communicator from the Institute of Scientific and Technical Communicators.</p>
-          <p><a href="https://s3.amazonaws.com/m.k.c/ISTC_Comm1706_MadWorld.pdf" target="_blank" rel="noopener noreferrer">Read the article (PDF) ↗</a></p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">02 / NEWS</span>
-          <h3>KSL published article</h3>
-          <p>A school assignment that I developed into a published article for KSL, a Utah-based NBC affiliate.</p>
-          <p><a href="https://www.ksl.com/article/18505271" target="_blank" rel="noopener noreferrer">Read the KSL article ↗</a></p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">03 / MORE EXAMPLES</span>
-          <h3>Is 00000 a ZIP code?</h3>
-          <p>As far as the button on my weather app is concerned, it is. OpenWeather gets the last word.</p>
-          <p><a href={`${base}demos/`}>Try it ↗</a></p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section wrap" id="section-keep-exploring" data-toc-section>
-    <div class="contact-strip">
-      <div>
-        <p class="eyebrow">KEEP EXPLORING</p>
-        <h2>Writing is one part of the work</h2>
-        <p>I also build documentation workflows, work directly with code and web technologies, and lead teams responsible for accurate, on-time deliverables.</p>
-      </div>
-      <div class="actions">
-        <a class="button primary" href={`${base}demos/`}>Try code demos</a>
-        <a class="button secondary" href={base}>Back to home</a>
-      </div>
-    </div>
-  </section>
+  <div class="links" id="section-keep-exploring">
+    <a href="/docs-as-code/">How I publish this site</a>
+    <a href="/index.html#writing">More samples on the homepage</a>
+  </div>
 </BaseLayout>
