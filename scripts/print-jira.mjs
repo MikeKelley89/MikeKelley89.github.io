@@ -5,7 +5,7 @@ import puppeteer from 'puppeteer';
 // Render the local Astro output at its public URL so PDF links remain usable.
 const dist = resolve('dist');
 const pageURL = new URL('https://mikekelley89.github.io/training/jira-create-task/');
-const browser = await puppeteer.launch({ headless: 'shell' });
+const browser = await puppeteer.launch(process.env.GITHUB_ACTIONS ? { channel: 'chrome' } : {});
 try {
   const page = await browser.newPage();
   await page.setJavaScriptEnabled(false);
